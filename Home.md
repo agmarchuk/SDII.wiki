@@ -17,7 +17,7 @@
 ## Тестовые наборы
 
 ## Проекты
-* [PlaformProperties - Измерения характеристик платформы](PlaformProperties)
+* [P01_PlaformProperties - Измерения характеристик платформы](P01_PlaformProperties)
 
 
  
